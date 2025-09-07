@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Homesh Pal - Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+    body {
+      background: #0d0d0d;
+      color: #f5f5f5;
+      line-height: 1.6;
+    }
+    header {
+      background: #111;
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.6);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    header h1 {
+      color: #e63946;
+    }
+    nav a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: #f5f5f5;
+      font-weight: bold;
+      position: relative;
+      transition: color 0.3s;
+    }
+    nav a::after {
+      content: "";
+      position: absolute;
+      width: 0;
+      height: 2px;
+      background: #e63946;
+      left: 0;
+      bottom: -4px;
+      transition: width 0.3s;
+    }
+    nav a:hover {
+      color: #e63946;
+    }
+    nav a:hover::after {
+      width: 100%;
+    }
+    .hero {
+      text-align: center;
+      padding: 100px 20px;
+      background: linear-gradient(to right, #1a1a1a, #0d0d0d);
+      animation: fadeSlide 1.2s ease-in-out;
+    }
+    @keyframes fadeSlide {
+      0% {opacity: 0; transform: translateY(40px);}
+      100% {opacity: 1; transform: translateY(0);}
+    }
+    .hero h2 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+      color: #e63946;
+    }
+    .hero p {
+      font-size: 1.2em;
+      margin-bottom: 20px;
+      color: #ddd;
+    }
+    .btn {
+      padding: 10px 20px;
+      background: #e63946;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 1em;
+      transition: transform 0.3s, background 0.3s;
+    }
+    .btn:hover {
+      background: #b71c1c;
+      transform: scale(1.05);
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #e63946;
+    }
+    .skills, .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #1a1a1a;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.7);
+      border: 1px solid #333;
+      transition: transform 0.3s, box-shadow 0.3s, border 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 6px 16px rgba(230,57,70,0.5);
+      border: 1px solid #1637db;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #111;
+      color: #f5f5f5;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Homesh Pal</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Hello, I'm Homesh Pal</h2>
+    <p>A passionate developer skilled in web technologies and AI, eager to build impactful solutions.</p>
+    <a href="MyResume.pdf" class="btn" target="_blank">View Resume</a>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am an aspiring software developer from Ghaziabad, UP. I enjoy building web applications using HTML, CSS, Python, and Django. I am curious, hardworking, and always excited to learn new technologies.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="card">HTML</div>
+      <div class="card">CSS</div>
+      <div class="card">Python</div>
+      <div class="card">Basic Django</div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3 style="color:#e63946;">Amazon Clone</h3>
+        <p>A clone of the Amazon e-commerce platform built with web technologies.</p>
+      </div>
+      <div class="card">
+        <h3 style="color:#e63946;">AI Interpreter</h3>
+        <p>An AI-powered tool that interprets and processes text inputs intelligently.</p>
+      </div>
+      <div class="card">
+        <h3 style="color:#e63946;">Other Websites</h3>
+        <p>Various personal and academic projects showcasing web design and development skills.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:homeshpal77@gmail.com" style="color:#e63946;">homeshpal77@gmail.com</a></p>
+    <p>Phone: 9310327451</p>
+    <p>Location: Ghaziabad, UP</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Homesh Pal | Portfolio</p>
+  </footer>
+</body>
+</html>
